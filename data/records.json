@@ -7,17 +7,17 @@
       "unit": "Adana Kadastro Müdürlüğü",
       "category": "Bilgisayar",
       "priority": "Normal",
-      "status": "Yeni Talep",
+      "status": "Teslim Edildi",
       "assignee": "01",
       "brand": "lenova",
       "model": "01",
       "inventoryNo": "0001",
       "description": "güç gelmiyor",
       "dueDate": "2026-12-05T12:00:00.000Z",
-      "updatedAt": "2026-12-06T12:05:13.372Z",
+      "updatedAt": "2026-12-06T12:06:41.240Z",
       "id": "BT-2026-0001",
       "openedAt": "2026-12-06T12:05:13.372Z",
-      "closedAt": null,
+      "closedAt": "2026-12-06T12:06:41.240Z",
       "notes": []
     }
   ],
@@ -29,6 +29,12 @@
       "ref": "BT-2026-0001",
       "by": "hataytkbm012-blip",
       "at": "2026-12-06T12:05:13.372Z"
+    },
+    {
+      "action": "Arıza güncellendi",
+      "ref": "BT-2026-0001",
+      "by": "hataytkbm012-blip",
+      "at": "2026-12-06T12:06:41.241Z"
     }
   ],
   "unitCatalog": {
