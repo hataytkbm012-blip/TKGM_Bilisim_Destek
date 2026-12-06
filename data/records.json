@@ -1,8 +1,368 @@
 {
-  "version": 1,
+  "version": 2,
   "sample": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "subject": "bilgisayar arızası",
+      "unit": "Adana Kadastro Müdürlüğü",
+      "category": "Bilgisayar",
+      "priority": "Normal",
+      "status": "Yeni Talep",
+      "assignee": "01",
+      "brand": "lenova",
+      "model": "01",
+      "inventoryNo": "0001",
+      "description": "güç gelmiyor",
+      "dueDate": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-06T12:05:13.372Z",
+      "id": "BT-2026-0001",
+      "openedAt": "2026-12-06T12:05:13.372Z",
+      "closedAt": null,
+      "notes": []
+    }
+  ],
   "assets": [],
   "staffComments": [],
-  "activity": []
+  "activity": [
+    {
+      "action": "Arıza oluşturuldu",
+      "ref": "BT-2026-0001",
+      "by": "hataytkbm012-blip",
+      "at": "2026-12-06T12:05:13.372Z"
+    }
+  ],
+  "unitCatalog": {
+    "provinces": [
+      "Adana",
+      "Hatay",
+      "Mersin",
+      "Osmaniye"
+    ],
+    "units": [
+      {
+        "il": "Adana",
+        "ilce": "Adana",
+        "tur": "Kadastro",
+        "ad": "Adana Kadastro Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Aladağ",
+        "tur": "Tapu",
+        "ad": "Aladağ Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Ceyhan",
+        "tur": "Tapu",
+        "ad": "Ceyhan Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Çukurova",
+        "tur": "Tapu",
+        "ad": "Çukurova Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Feke",
+        "tur": "Tapu",
+        "ad": "Feke Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "İmamoğlu",
+        "tur": "Tapu",
+        "ad": "İmamoğlu Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Karaisalı",
+        "tur": "Tapu",
+        "ad": "Karaisalı Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Karataş",
+        "tur": "Tapu",
+        "ad": "Karataş Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Kozan",
+        "tur": "Tapu",
+        "ad": "Kozan Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Pozantı",
+        "tur": "Tapu",
+        "ad": "Pozantı Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Saimbeyli",
+        "tur": "Tapu",
+        "ad": "Saimbeyli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Sarıçam",
+        "tur": "Tapu",
+        "ad": "Sarıçam Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Seyhan",
+        "tur": "Tapu",
+        "ad": "Seyhan Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Tufanbeyli",
+        "tur": "Tapu",
+        "ad": "Tufanbeyli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Yumurtalık",
+        "tur": "Tapu",
+        "ad": "Yumurtalık Tapu Müdürlüğü"
+      },
+      {
+        "il": "Adana",
+        "ilce": "Yüreğir",
+        "tur": "Tapu",
+        "ad": "Yüreğir Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Hatay",
+        "tur": "Kadastro",
+        "ad": "Hatay Kadastro Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Altınözü",
+        "tur": "Tapu",
+        "ad": "Altınözü Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Antakya",
+        "tur": "Tapu",
+        "ad": "Antakya Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Arsuz",
+        "tur": "Tapu",
+        "ad": "Arsuz Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Belen",
+        "tur": "Tapu",
+        "ad": "Belen Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Defne",
+        "tur": "Tapu",
+        "ad": "Defne Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Dörtyol",
+        "tur": "Tapu",
+        "ad": "Dörtyol Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Erzin",
+        "tur": "Tapu",
+        "ad": "Erzin Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Hassa",
+        "tur": "Tapu",
+        "ad": "Hassa Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "İskenderun",
+        "tur": "Tapu",
+        "ad": "İskenderun Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Kırıkhan",
+        "tur": "Tapu",
+        "ad": "Kırıkhan Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Kumlu",
+        "tur": "Tapu",
+        "ad": "Kumlu Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Payas",
+        "tur": "Tapu",
+        "ad": "Payas Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Reyhanlı",
+        "tur": "Tapu",
+        "ad": "Reyhanlı Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Samandağ",
+        "tur": "Tapu",
+        "ad": "Samandağ Tapu Müdürlüğü"
+      },
+      {
+        "il": "Hatay",
+        "ilce": "Yayladağı",
+        "tur": "Tapu",
+        "ad": "Yayladağı Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Mersin",
+        "tur": "Kadastro",
+        "ad": "Mersin Kadastro Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Akdeniz",
+        "tur": "Tapu",
+        "ad": "Akdeniz Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Anamur",
+        "tur": "Tapu",
+        "ad": "Anamur Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Aydıncık",
+        "tur": "Tapu",
+        "ad": "Aydıncık Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Bozyazı",
+        "tur": "Tapu",
+        "ad": "Bozyazı Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Çamlıyayla",
+        "tur": "Tapu",
+        "ad": "Çamlıyayla Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Erdemli",
+        "tur": "Tapu",
+        "ad": "Erdemli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Gülnar",
+        "tur": "Tapu",
+        "ad": "Gülnar Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Mezitli",
+        "tur": "Tapu",
+        "ad": "Mezitli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Mut",
+        "tur": "Tapu",
+        "ad": "Mut Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Silifke",
+        "tur": "Tapu",
+        "ad": "Silifke Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Tarsus",
+        "tur": "Tapu",
+        "ad": "Tarsus Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Toroslar",
+        "tur": "Tapu",
+        "ad": "Toroslar Tapu Müdürlüğü"
+      },
+      {
+        "il": "Mersin",
+        "ilce": "Yenişehir",
+        "tur": "Tapu",
+        "ad": "Yenişehir Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Osmaniye",
+        "tur": "Kadastro",
+        "ad": "Osmaniye Kadastro Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Bahçe",
+        "tur": "Tapu",
+        "ad": "Bahçe Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Düziçi",
+        "tur": "Tapu",
+        "ad": "Düziçi Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Hasanbeyli",
+        "tur": "Tapu",
+        "ad": "Hasanbeyli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Kadirli",
+        "tur": "Tapu",
+        "ad": "Kadirli Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Osmaniye",
+        "tur": "Tapu",
+        "ad": "Osmaniye Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Sumbas",
+        "tur": "Tapu",
+        "ad": "Sumbas Tapu Müdürlüğü"
+      },
+      {
+        "il": "Osmaniye",
+        "ilce": "Toprakkale",
+        "tur": "Tapu",
+        "ad": "Toprakkale Tapu Müdürlüğü"
+      }
+    ]
+  }
 }
