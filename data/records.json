@@ -19,6 +19,24 @@
       "openedAt": "2026-12-06T12:05:13.372Z",
       "closedAt": "2026-12-06T12:06:41.240Z",
       "notes": []
+    },
+    {
+      "subject": "Bilgisayar arızası",
+      "unit": "Aladağ Tapu Müdürlüğü",
+      "category": "Bilgisayar",
+      "priority": "Normal",
+      "status": "Yeni Talep",
+      "assignee": "001",
+      "brand": "Lenovo",
+      "model": "234",
+      "inventoryNo": "0065",
+      "description": "Güç gelmiyor",
+      "dueDate": "2026-12-07T12:00:00.000Z",
+      "updatedAt": "2026-12-07T22:01:23.282Z",
+      "id": "BT-2026-0002",
+      "openedAt": "2026-12-07T22:01:23.282Z",
+      "closedAt": null,
+      "notes": []
     }
   ],
   "assets": [],
@@ -35,6 +53,12 @@
       "ref": "BT-2026-0001",
       "by": "hataytkbm012-blip",
       "at": "2026-12-06T12:06:41.241Z"
+    },
+    {
+      "action": "Arıza oluşturuldu",
+      "ref": "BT-2026-0002",
+      "by": "hataytkbm012-blip",
+      "at": "2026-12-07T22:01:23.283Z"
     }
   ],
   "unitCatalog": {
