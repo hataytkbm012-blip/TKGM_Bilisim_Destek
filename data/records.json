@@ -48,9 +48,9 @@
       "brand": "lenova",
       "model": "hp",
       "inventoryNo": "0002",
-      "description": "GÜÇ GELMİYOR \nBAKIMDA",
+      "description": "GÜÇ GELMİYOR \nBAKIMDA\nAİLİYET OLSUN",
       "dueDate": "2026-12-07T12:00:00.000Z",
-      "updatedAt": "2026-12-08T08:17:28.306Z",
+      "updatedAt": "2026-12-08T08:19:51.169Z",
       "id": "BT-2026-0003",
       "openedAt": "2026-12-08T08:15:43.363Z",
       "closedAt": null,
@@ -89,6 +89,12 @@
       "ref": "BT-2026-0003",
       "by": "hataytkbm012-blip",
       "at": "2026-12-08T08:17:28.306Z"
+    },
+    {
+      "action": "Arıza güncellendi",
+      "ref": "BT-2026-0003",
+      "by": "hataytkbm012-blip",
+      "at": "2026-12-08T08:19:51.170Z"
     }
   ],
   "unitCatalog": {
