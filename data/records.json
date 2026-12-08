@@ -37,6 +37,24 @@
       "openedAt": "2026-12-07T22:01:23.282Z",
       "closedAt": null,
       "notes": []
+    },
+    {
+      "subject": "bilgisayar arızası",
+      "unit": "Antakya Tapu Müdürlüğü",
+      "category": "Bilgisayar",
+      "priority": "Yüksek",
+      "status": "Yeni Talep",
+      "assignee": "01",
+      "brand": "lenova",
+      "model": "hp",
+      "inventoryNo": "0002",
+      "description": "GÜÇ GELMİYOR",
+      "dueDate": "2026-12-07T12:00:00.000Z",
+      "updatedAt": "2026-12-08T08:15:43.363Z",
+      "id": "BT-2026-0003",
+      "openedAt": "2026-12-08T08:15:43.363Z",
+      "closedAt": null,
+      "notes": []
     }
   ],
   "assets": [],
@@ -59,6 +77,12 @@
       "ref": "BT-2026-0002",
       "by": "hataytkbm012-blip",
       "at": "2026-12-07T22:01:23.283Z"
+    },
+    {
+      "action": "Arıza oluşturuldu",
+      "ref": "BT-2026-0003",
+      "by": "hataytkbm012-blip",
+      "at": "2026-12-08T08:15:43.365Z"
     }
   ],
   "unitCatalog": {
